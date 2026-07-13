@@ -1,0 +1,30 @@
+fun main() {
+    print("enter Enrollment no:")
+    val e = readLine()
+  print("student name:")
+    val r = readLine()
+    print("student branch:")
+    val t = readLine()
+    print("student class:")
+    val y = readLine()
+    print("student batch:")
+    val u = readLine()
+    print("student college name:")
+    val i = readLine()
+    print("student university name:")
+    val o = readLine()
+    print("student age:")
+    val p = readLine()
+    println("****************************")
+
+    println("enter enrollment no:$e")
+    println("student name:$r")
+    println("student branch:$t")
+    println("student class:$y")
+    println("student batch:$u")
+    println("student college name:$i")
+    println("student university name:$o")
+    println("student age:$p")
+
+
+}
